@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yoseif Sameh (TEKA) — Self-taught Developer</title>
+<meta name="description" content="Yoseif Sameh, known online as TEKA. Self-taught developer from Giza, Egypt. Flutter apps, hand-coded websites, and a Python series in Arabic." />
+<meta name="theme-color" content="#05070C" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Yoseif Sameh (TEKA) — Self-taught Developer" />
+<meta property="og:description" content="Flutter apps, hand-coded websites, and a Python series in Arabic. Built in Giza, Egypt." />
+<meta property="og:image" content="teka-hero.jpg" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305070C'/%3E%3Cpath d='M11 11l-4 5 4 5M21 11l4 5-4 5M18 8l-4 16' stroke='%232E7DFF' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="scroll-progress"></div>
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="site-header-wrap">
+  <div class="site-header">
+    <a class="brand" href="#top" aria-label="TEKA — home">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span class="brand-name">TEKA<span class="brand-ext">.dev</span></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work"><span class="nav-slash">//</span>Work</a>
+      <a href="#about"><span class="nav-slash">//</span>About</a>
+      <a href="#stack"><span class="nav-slash">//</span>Stack</a>
+      <a href="#contact"><span class="nav-slash">//</span>Contact</a>
+    </nav>
+    <div class="header-controls">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">
+        <span class="theme-icon theme-icon-sun" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        </span>
+        <span class="theme-icon theme-icon-moon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </span>
+        <span class="theme-label">Lights</span>
+      </button>
+      <a class="cv-link" href="https://wa.me/Iwwl" target="_blank" rel="noopener">
+        <span>sayHi()</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero shell" id="top">
+    <div class="hero-copy">
+      <div class="eyebrow-pill reveal">
+        <span class="pulse-dot"></span>
+        <span>SELF-TAUGHT DEVELOPER · GIZA, EGYPT</span>
+      </div>
+      <h1 class="hero-title reveal delay-1">Yoseif Sameh<span class="accent-dot">.</span></h1>
+      <p class="hero-subtitle reveal delay-1">
+        Second-year <strong>business information systems</strong> student who builds the whole thing:
+        a prayer-times app that ships to Android, websites that live on my own domain, and a
+        <strong>Python series in Arabic</strong> that teaches beginners.
+      </p>
+
+      <div class="ide-window reveal delay-2">
+        <div class="ide-header">
+          <div class="ide-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+          <div class="ide-tabs">
+            <button class="ide-tab active" type="button" data-tab="py"><span class="tab-badge py">PY</span>teka.py</button>
+            <button class="ide-tab" type="button" data-tab="dart"><span class="tab-badge dart">D</span>noor.dart</button>
+            <button class="ide-tab" type="button" data-tab="json"><span class="tab-badge json">{}</span>stack.json</button>
+          </div>
+          <button class="ide-run-btn" id="runBtn" type="button">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Run
+          </button>
+        </div>
+        <div class="ide-body">
+          <div class="ide-gutter" id="ideGutter">1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>11<br>12</div>
+          <div class="ide-content" id="ideContent">
+<pre class="pane active" data-pane="py"><span class="cm"># what I actually do all day</span>
+<span class="kw">class</span> <span class="cl">TEKA</span>:
+    role  = <span class="st">"self-taught developer"</span>
+    study = <span class="st">"BIS · 2nd year"</span>
+    base  = <span class="st">"Giza, EG"</span>
+
+    <span class="kw">def</span> <span class="fn">build</span>(self):
+        <span class="kw">for</span> idea <span class="kw">in</span> ideas:
+            ship(idea)      <span class="cm"># then learn from it</span>
+        <span class="kw">return</span> <span class="st">"still learning"</span>
+
+<span class="fn">print</span>(TEKA().build())<span class="cursor"></span></pre>
+<pre class="pane" data-pane="dart"><span class="cm">// noor — one screen, five tools</span>
+<span class="kw">class</span> <span class="cl">NoorHome</span> <span class="kw">extends</span> <span class="cl">StatelessWidget</span> {
+  <span class="kw">final</span> tools = [<span class="st">'prayer times'</span>, <span class="st">'qibla'</span>,
+                 <span class="st">'azkar'</span>, <span class="st">'sebha'</span>, <span class="st">'fasting'</span>];
+
+  <span class="cl">Widget</span> <span class="fn">build</span>(<span class="cl">BuildContext</span> ctx) =&gt;
+      <span class="cl">Scaffold</span>(body: <span class="cl">GridView</span>(children: tools));
+}</pre>
+<pre class="pane" data-pane="json"><span class="vr">"stack"</span>: {
+  <span class="vr">"real_use"</span>: [<span class="st">"python"</span>, <span class="st">"dart"</span>, <span class="st">"flutter"</span>,
+               <span class="st">"html"</span>, <span class="st">"css"</span>, <span class="st">"javascript"</span>,
+               <span class="st">"git"</span>, <span class="st">"android studio"</span>],
+  <span class="vr">"learning"</span>: [<span class="st">"backend basics"</span>, <span class="st">"c#"</span>],
+  <span class="vr">"honest"</span>: <span class="num">true</span>
+}</pre>
+          </div>
+        </div>
+        <div class="ide-console" id="ideConsole">
+          <div class="ide-console-bar">
+            <span class="console-title"><span class="console-status-dot"></span>TERMINAL</span>
+            <button class="console-close" id="consoleClose" type="button" aria-label="Close console">&times;</button>
+          </div>
+          <div class="console-lines" id="consoleLines"></div>
+        </div>
+        <div class="ide-statusbar">
+          <div class="ide-status-left"><span class="status-branch">main</span><span>python 3.12</span></div>
+          <div class="ide-status-right"><span>UTF-8</span><span>LF</span></div>
+        </div>
+      </div>
+
+      <div class="hero-actions reveal delay-3">
+        <a class="button primary" href="#work">
+          Explore projects
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="button ghost" href="https://wa.me/Iwwl" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a11 11 0 0 1-4-2.5 11 11 0 0 1-2.2-3.4c-.2-.6-.2-1.2 0-1.6.2-.4.9-1 1.2-1.1.3-.1.6 0 .8.3l.9 1.5c.1.3.1.5-.1.7l-.4.5c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 2 .3.2.5.2.7 0l.5-.5c.2-.2.4-.2.7-.1l1.5.8c.3.2.4.5.3.8z"/></svg>
+          WhatsApp
+        </a>
+        <div class="hero-socials">
+          <a href="https://github.com/tekaceo" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5a4 4 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@inla" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3h-2.7v11.4a2.6 2.6 0 1 1-2.1-2.6V9.1a5.3 5.3 0 1 0 4.8 5.3V8.7a5.7 5.7 0 0 0 3.5 1.2V7.2a3.4 3.4 0 0 1-3.5-3.4V3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-meta reveal delay-3">
+        <div><span>Core stack</span><strong>Python · Flutter · Web</strong></div>
+        <div><span>Status</span><strong>Open to internships &amp; junior roles</strong></div>
+      </div>
+    </div>
+
+    <figure class="portrait-frame reveal delay-2">
+      <div class="portrait-beam-glow" aria-hidden="true"></div>
+      <div class="portrait-beam-ring" aria-hidden="true"></div>
+      <div class="portrait-inner">
+        <div class="portrait-tag"><span class="tag-dot"></span>// TEKA.JPG</div>
+        <img class="portrait" src="teka-hero.jpg" alt="Yoseif Sameh (TEKA) in a black suit" />
+        <div class="portrait-vignette">
+          <div class="portrait-badge-top"><span class="status-live-dot"></span><span>Available for work</span></div>
+          <div class="portrait-badge-sub">Flutter · Python · Web · Giza</div>
+        </div>
+      </div>
+    </figure>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item">
+        <span>PYTHON</span><span class="m-dot">◆</span><span>FLUTTER</span><span class="m-dot">◆</span><span>DART</span><span class="m-dot">◆</span><span>HTML</span><span class="m-dot">◆</span><span>CSS</span><span class="m-dot">◆</span><span>JAVASCRIPT</span><span class="m-dot">◆</span><span>GIT</span><span class="m-dot">◆</span><span>ANDROID STUDIO</span><span class="m-dot">◆</span><span>CLOUDFLARE</span><span class="m-dot">◆</span><span>PHOTOSHOP</span><span class="m-dot">◆</span><span>VIDEO EDITING</span><span class="m-dot">◆</span>
+      </div>
+      <div class="marquee-item">
+        <span>PYTHON</span><span class="m-dot">◆</span><span>FLUTTER</span><span class="m-dot">◆</span><span>DART</span><span class="m-dot">◆</span><span>HTML</span><span class="m-dot">◆</span><span>CSS</span><span class="m-dot">◆</span><span>JAVASCRIPT</span><span class="m-dot">◆</span><span>GIT</span><span class="m-dot">◆</span><span>ANDROID STUDIO</span><span class="m-dot">◆</span><span>CLOUDFLARE</span><span class="m-dot">◆</span><span>PHOTOSHOP</span><span class="m-dot">◆</span><span>VIDEO EDITING</span><span class="m-dot">◆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="section shell" id="work">
+    <div class="section-head reveal">
+      <p class="section-kicker">02 / SELECTED WORK</p>
+      <h2>Things I built and<br />actually shipped.</h2>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card project-featured spotlight-card reveal">
+        <div class="project-index-col">
+          <span class="project-index">01</span>
+          <span class="featured-pill">FLAGSHIP</span>
+        </div>
+        <div class="project-main">
+          <div class="project-topline">
+            <h3>Noor <span class="project-kind">Islamic companion app</span></h3>
+            <div class="project-actions">
+              <span class="project-domain">tekadev.dev/app</span>
+              <a class="repo-button" href="https://tekadev.dev/app" target="_blank" rel="noopener">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+          <p class="project-lead">An Islamic companion app I designed and built end to end: prayer times from your real location, a qibla compass, azkar for every occasion, a wooden sebha, and fasting reminders — on Android and as an installable web app.</p>
+          <div class="project-shot">
+            <img src="noor.jpg" alt="Noor app screens" loading="lazy" />
+          </div>
+          <div class="project-metrics">
+            <div class="metric-chip"><strong>2</strong><span>Android + web build</span></div>
+            <div class="metric-chip"><strong>5</strong><span>Core tools in one app</span></div>
+            <div class="metric-chip"><strong>Live</strong><span>Shipped Dec 2026</span></div>
+          </div>
+          <div class="project-blueprint">
+            <div class="bp-step"><span class="bp-kicker">Splash</span><span class="bp-link">cinematic open</span></div>
+            <div class="bp-step"><span class="bp-kicker">Location</span><span class="bp-link">prayer times + qibla</span></div>
+            <div class="bp-step"><span class="bp-kicker">Azkar</span><span class="bp-link">Hisn al-Muslim</span></div>
+            <div class="bp-step"><span class="bp-kicker">Reminders</span><span class="bp-link">Cloudflare push</span></div>
+          </div>
+          <div class="project-details">
+            <div>
+              <span class="label">The problem</span>
+              <p>Most azkar apps are either ugly or bloated with ads. I wanted one screen that feels calm, opens fast, and gives you the five things you actually use daily.</p>
+            </div>
+            <div>
+              <span class="label">What I built</span>
+              <p>Flutter app with prayer times computed from the user's location, a qibla compass, azkar with search, a sebha with three bead styles, six themes, four Arabic fonts, and a floating zikr card on Android. Web version is installable to the home screen; iPhone gets an unsigned sideload build.</p>
+            </div>
+          </div>
+          <div class="tags"><span>Flutter</span><span>Dart</span><span>Android Studio</span><span>Cloudflare</span><span>HTML/CSS/JS</span><span>PWA</span></div>
+        </div>
+      </article>
+
+      <article class="project-card spotlight-card reveal">
+        <div class="project-index-col"><span class="project-index">02</span></div>
+        <div class="project-main">
+          <div class="project-topline">
+            <h3>tekadev.dev <span class="project-kind">Portfolio hub</span></h3>
+            <div class="project-actions">
+              <span class="project-domain">tekadev.dev</span>
+              <a class="repo-button" href="https://tekadev.dev" target="_blank" rel="noopener">Visit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+          <p class="project-lead">My own domain, hand-coded: a portfolio that grew into a hub for every page I ship — several design directions, an app download page, and this rebuild.</p>
+          <div class="project-shot"><img src="site.jpg" alt="tekadev.dev homepage" loading="lazy" /></div>
+          <div class="project-metrics">
+            <div class="metric-chip"><strong>6</strong><span>Live pages</span></div>
+            <div class="metric-chip"><strong>.dev</strong><span>Own domain + DNS</span></div>
+            <div class="metric-chip"><strong>0</strong><span>Page builders</span></div>
+          </div>
+          <div class="project-details">
+            <div>
+              <span class="label">What it is</span>
+              <p>No template, no site builder. Hand-written HTML, CSS and JavaScript on GitHub Pages, with a custom domain I bought, pointed and keep running myself.</p>
+            </div>
+            <div>
+              <span class="label">Why it matters</span>
+              <p>It taught me the parts tutorials skip: DNS records, HTTPS, caching, mobile layout bugs, and fixing a broken page at 1am because a link had to work.</p>
+            </div>
+          </div>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span><span>DNS</span><span>Responsive</span></div>
+        </div>
+      </article>
+
+      <article class="project-card spotlight-card reveal">
+        <div class="project-index-col"><span class="project-index">03</span></div>
+        <div class="project-main">
+          <div class="project-topline">
+            <h3>Python series <span class="project-kind">TEKA DEV content</span></h3>
+            <div class="project-actions">
+              <span class="project-domain">@inla</span>
+              <a class="repo-button" href="https://www.tiktok.com/@inla" target="_blank" rel="noopener">Watch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+          <p class="project-lead">Short Python lessons in Arabic, written, recorded, edited and published under my own brand — the same thing I do for clients, done for my own page.</p>
+          <div class="project-shot"><img src="series.jpg" alt="TEKA DEV Python series videos" loading="lazy" /></div>
+          <div class="project-metrics">
+            <div class="metric-chip"><strong>5</strong><span>Platforms</span></div>
+            <div class="metric-chip"><strong>1 min</strong><span>Per lesson</span></div>
+            <div class="metric-chip"><strong>In-house</strong><span>Edit + motion</span></div>
+          </div>
+          <div class="project-details">
+            <div>
+              <span class="label">What it is</span>
+              <p>A series that takes one Python idea per video and shows it running, not just talking about it. Published on TikTok, Instagram, Redz, Facebook and YouTube under TEKA DEV.</p>
+            </div>
+            <div>
+              <span class="label">What I do on it</span>
+              <p>Script, screen recording, edit, motion graphics and captions. It is also how I keep my own fundamentals sharp while studying.</p>
+            </div>
+          </div>
+          <div class="tags"><span>Python</span><span>Scripting</span><span>Video editing</span><span>Motion</span><span>Arabic</span><span>Publishing</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section section-dark" id="about">
+    <div class="shell about-grid">
+      <div class="about-left reveal">
+        <div class="section-head light">
+          <p class="section-kicker">03 / ABOUT</p>
+          <h2>I'd rather ship it<br />than talk about it.</h2>
+        </div>
+        <div class="about-spec-card">
+          <div class="spec-row"><span class="spec-key">Study</span><span class="spec-val">BIS · 2nd year<br /><em>معهد الدراسات المتطورة · Haram</em></span></div>
+          <div class="spec-row"><span class="spec-key">Base</span><span class="spec-val">Giza, Egypt<br /><em>remote-friendly</em></span></div>
+          <div class="spec-row"><span class="spec-key">Learning</span><span class="spec-val">Backend basics · C#<br /><em>openly, not claimed</em></span></div>
+        </div>
+      </div>
+      <div class="about-copy reveal delay-1">
+        <p class="big-copy">Real projects. Honest levels. Nothing invented.</p>
+        <p>I'm Yoseif — TEKA online. I study business information systems and most of what I know about code I learned by building it: an app that installs on Android, pages that live on my own domain, and videos that explain Python in Arabic.</p>
+        <p>I'm early in this and I say so. I don't call myself an engineer, and I don't list a tool I've only watched a tutorial about. What I do have is the habit of finishing: an idea turns into a working link, a bug gets found and fixed, and the next build starts from what the last one taught me.</p>
+        <div class="principles-grid">
+          <div class="principle-item"><span class="principle-num">01</span><strong>Ship, then learn</strong><p>A finished thing that works beats a perfect plan that never leaves the notes app.</p></div>
+          <div class="principle-item"><span class="principle-num">02</span><strong>Own the whole thing</strong><p>Design, code, build, domain, publish. If it breaks, it's mine to fix.</p></div>
+          <div class="principle-item"><span class="principle-num">03</span><strong>Say what's true</strong><p>Levels stay honest: what I use daily is listed apart from what I'm still learning.</p></div>
+        </div>
+        <div class="about-links">
+          <a href="https://github.com/tekaceo" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.tiktok.com/@inla" target="_blank" rel="noopener">TikTok ↗</a>
+          <a href="https://wa.me/Iwwl" target="_blank" rel="noopener">WhatsApp ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STACK ============ -->
+  <section class="section shell" id="stack">
+    <div class="section-head reveal">
+      <p class="section-kicker">04 / TOOLKIT</p>
+      <h2>What I actually use.</h2>
+      <p class="section-note"><span class="legend-dot real"></span> in real use <span class="legend-dot learning"></span> still learning</p>
+    </div>
+    <div class="bento-grid">
+      <div class="bento-item bento-large spotlight-card reveal">
+        <span class="bento-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h10M4 17h13"/><circle cx="19" cy="17" r="2.4"/></svg>
+        </span>
+        <h3>How I build</h3>
+        <p class="bento-desc">One person, one loop. I design it, write it, build it, put it online, then fix what real users break.</p>
+        <ul class="bento-features">
+          <li><span>Design the screen in Photoshop or Figma before touching code.</span></li>
+          <li><span>Build with the simplest stack that ships: Flutter, or plain HTML/CSS/JS.</span></li>
+          <li><span>Deploy, then watch it on a real phone and fix what looks wrong.</span></li>
+        </ul>
+        <div class="arch-flow">
+          <div class="arch-node"><span class="arch-badge">01</span>Idea</div>
+          <div class="arch-arrow"><span class="flow-pulse"></span></div>
+          <div class="arch-node"><span class="arch-badge">02</span>Design</div>
+          <div class="arch-arrow"><span class="flow-pulse delay-p1"></span></div>
+          <div class="arch-node"><span class="arch-badge">03</span>Build</div>
+          <div class="arch-arrow"><span class="flow-pulse delay-p2"></span></div>
+          <div class="arch-node"><span class="arch-badge">04</span>Ship</div>
+        </div>
+        <div class="bento-tags"><span class="real">Git</span><span class="real">GitHub Pages</span><span class="real">Android Studio</span><span class="real">Cloudflare</span><span class="learning">Backend basics</span></div>
+      </div>
+
+      <div class="bento-item spotlight-card reveal delay-1">
+        <span class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18.5h2"/></svg></span>
+        <h3>Mobile &amp; apps</h3>
+        <p class="bento-desc">Screens that have to work on a cheap Android phone in someone's hand, not just in a preview.</p>
+        <div class="bento-tags"><span class="real">Flutter</span><span class="real">Dart</span><span class="real">Android Studio</span><span class="real">APK builds</span><span class="real">PWA</span></div>
+      </div>
+
+      <div class="bento-item spotlight-card reveal delay-2">
+        <span class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="4" width="19" height="15" rx="2.5"/><path d="M2.5 8.5h19"/><path d="M6.5 6.2h.01M9.2 6.2h.01"/></svg></span>
+        <h3>Web</h3>
+        <p class="bento-desc">Hand-written pages: layout, animation, responsive behaviour and the boring fixes that make it feel finished.</p>
+        <div class="bento-tags"><span class="real">HTML</span><span class="real">CSS</span><span class="real">JavaScript</span><span class="real">Responsive</span><span class="real">GitHub Pages</span></div>
+      </div>
+
+      <div class="bento-item spotlight-card reveal">
+        <span class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 6 4 12l4 6M16 6l4 6-4 6"/><path d="M13.5 4 10.5 20"/></svg></span>
+        <h3>Python &amp; automation</h3>
+        <p class="bento-desc">The language I teach and use for scripts, small tools and anything repetitive that should not be manual.</p>
+        <div class="bento-tags"><span class="real">Python</span><span class="real">Scripting</span><span class="real">File &amp; data tasks</span><span class="learning">C#</span><span class="learning">Backend APIs</span></div>
+      </div>
+
+      <div class="bento-item spotlight-card reveal delay-1">
+        <span class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18 4.5 4.5 0 0 0 0-9 4.5 4.5 0 0 1 0-9z"/></svg></span>
+        <h3>Design &amp; media</h3>
+        <p class="bento-desc">Where the look comes from: ad design, brand identity, photo edits and video — the part people judge first.</p>
+        <div class="bento-tags"><span class="real">Photoshop</span><span class="real">Ad design</span><span class="real">Video editing</span><span class="real">Motion graphics</span><span class="real">AI tools</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section-dark" id="contact">
+    <div class="shell contact-inner reveal">
+      <p class="contact-kicker">05 / CONTACT</p>
+      <h2>Got something<br />worth building?</h2>
+      <p class="contact-sub">Open to internships, junior roles and freelance work. WhatsApp is the fastest way to reach me — no forms, no waiting.</p>
+      <div class="contact-actions-row">
+        <a class="button primary whatsapp-btn" href="https://wa.me/Iwwl" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a11 11 0 0 1-4-2.5 11 11 0 0 1-2.2-3.4c-.2-.6-.2-1.2 0-1.6.2-.4.9-1 1.2-1.1.3-.1.6 0 .8.3l.9 1.5c.1.3.1.5-.1.7l-.4.5c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 2 .3.2.5.2.7 0l.5-.5c.2-.2.4-.2.7-.1l1.5.8c.3.2.4.5.3.8z"/></svg>
+          Message me on WhatsApp
+        </a>
+        <a class="button ghost" href="https://github.com/tekaceo" target="_blank" rel="noopener">See the code ↗</a>
+      </div>
+      <div class="contact-bottom">
+        <span>Yoseif Sameh (TEKA) · Giza, Egypt</span>
+        <div>
+          <a href="https://github.com/tekaceo" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.tiktok.com/@inla" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.instagram.com/tekaadev/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/Iwwl" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<nav class="mobile-dock" aria-label="Quick sections">
+  <a href="#work"><span class="dock-dot"></span>Work</a>
+  <a href="#about"><span class="dock-dot"></span>About</a>
+  <a href="#stack"><span class="dock-dot"></span>Stack</a>
+  <a href="#contact"><span class="dock-dot"></span>Contact</a>
+</nav>
+
+<div class="global-toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
